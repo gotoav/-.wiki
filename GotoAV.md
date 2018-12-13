@@ -1,4 +1,4 @@
-# GotoAV最新地址
+# GotoAV 视频最新地址
 
 ## 最新地址 [点击进入最新地址](http://www.aavv.ml)
 
